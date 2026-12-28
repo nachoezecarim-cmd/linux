@@ -1,3 +1,4 @@
+
 {
   "name": "sound-by-buttons",
   "productName": "Sound By Buttons",
@@ -8,7 +9,7 @@
   "private": true,
   "scripts": {
     "start": "electron .",
-    "build:linux": "electron-builder --linux AppImage deb"
+    "build:linux": "electron-builder --linux AppImage deb --publish never"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.7.1",
@@ -29,6 +30,7 @@
       "buildResources": "build",
       "output": "dist"
     },
+    "publish": null,
     "files": [
       "index.html",
       "main.js",
