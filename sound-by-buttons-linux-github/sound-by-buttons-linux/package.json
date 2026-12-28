@@ -1,0 +1,62 @@
+{
+  "name": "sound-by-buttons",
+  "productName": "Sound By Buttons",
+  "version": "1.0.1",
+  "description": "Generated application",
+  "author": "ICEB VOLTAGE <Cuser SA>",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build:linux": "electron-builder --linux AppImage deb"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/share": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.soundbybuttons.app",
+    "productName": "Sound By Buttons",
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "preload.js",
+      "package.json",
+      "build/**"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "AudioVideo",
+      "icon": "build/icon.png",
+      "artifactName": "${productName}-${version}-${arch}.${ext}",
+      "executableName": "sound-by-buttons",
+      "synopsis": "Botonera de audio Sound By Buttons",
+      "description": "Aplicación para organizar y reproducir audios mediante una botonera."
+    },
+    "fileAssociations": [
+      {
+        "ext": "sbb",
+        "name": "Proyecto Sound By Buttons",
+        "description": "Proyecto de botonera Sound By Buttons",
+        "mimeType": "application/x-sound-by-buttons",
+        "role": "Editor",
+        "icon": "build/archivo-sbb.png"
+      }
+    ]
+  }
+}
